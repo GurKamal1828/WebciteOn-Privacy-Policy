@@ -1,6 +1,8 @@
+Last updated: 24 December 2026
+
 WebciteOn, developed by GoodPegg, respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, and share information when you use WebciteOn.
 
-Information We Collect Personal Information Name, business name, phone number Device and Usage Information Device type, operating system, app version Crash reports and anonymized analytics via third-party services like Firebase App usage patterns for performance improvements
+Information We Collect Personal Information When you fill in our form, we collect your name, business name, phone number, email address, city, state and gender, plus your answers about your business (business type and number of products). We use this only to contact you about setting up your WebciteOn website. We do not sell your information. Device and Usage Information Device type, operating system, app version Crash reports and anonymized analytics via third-party services like Firebase App usage patterns for performance improvements
 
 Media and Local Data Access to your photo library or device storage only when you save or load items locally Items or media you create in the app
 
